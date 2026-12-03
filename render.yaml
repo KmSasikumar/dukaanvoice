@@ -1,0 +1,17 @@
+# Render Blueprint — DukaanVoice (Kiroween 2026)
+# One-click deploy: connect this repo in the Render dashboard and the
+# service below is created from this file.
+services:
+  - type: web
+    name: dukaanvoice
+    env: node
+    plan: free
+    buildCommand: npm run build:all
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      # Optional: set GEMINI_API_KEY in the Render dashboard to enable
+      # Gemini intent extraction. Without it the on-device parser runs the demo.
+      - key: GEMINI_API_KEY
+        sync: false
