@@ -42,6 +42,10 @@ understanding + a dashboard — for a shop owner who has never typed in English.
 - AI: Gemini 2.5 Flash (optional) + deterministic fallback parser
 - Built from: Kiro specs in [`.kiro/specs/dukaanvoice`](.kiro/specs/dukaanvoice)
 
+## Try the no-key demo
+
+New here? Follow the [first-tester guide](docs/first-tester-guide.md) for a local demo with fictional data, sample prompts in three languages, and a simple way to share feedback.
+
 ## Run locally
 
 ```bash
