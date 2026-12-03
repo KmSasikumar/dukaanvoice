@@ -51,7 +51,7 @@ function orderDraftReply(lang: Lang, items: Item[]): string {
 }
 
 app.get('/api/health', (_req: Request, res: Response) => {
-  res.json({ ok: true, gemini: Boolean(process.env.GEMINI_API_KEY), time: new Date().toISOString() });
+  res.json({ ok: true, version: '1.0.1', gemini: Boolean(process.env.GEMINI_API_KEY), time: new Date().toISOString() });
 });
 
 app.get('/api/inventory', (_req: Request, res: Response) => {
